@@ -1,6 +1,6 @@
-============================================================
+
   ZipZip — How to Use (Windows)
-============================================================
+
 
 In-place ZIP / Split-ZIP / RAR converter that extracts huge archives
 back-to-front without needing 2x disk space.
