@@ -43,4 +43,7 @@ back-to-front without needing 2x disk space.
 5. SUPPORT & CONTACT
 - If you run into any issues, bugs, or have questions, feel free to
   reach out on Discord: "fixdag"
+
+ **Note on Disk Space:** Even though ZipZip shrinks and deletes the archive in real time as it extracts, you may still notice your used disk space increase. This is completely normal — heavily compressed files
+ (such as Zstandard or Deflate game assets) naturally take up more space once uncompressed than they did inside the archive.
 ============================================================
