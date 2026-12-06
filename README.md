@@ -15,7 +15,7 @@ back-to-front without needing 2x disk space.
   Uses FSCTL_SET_ZERO_DATA (hole punching), SetEndOfFile, and
   SetFileInformationByHandle (FileAllocationInfo), plus automatic
   handle refresh if Windows/antivirus holds onto freed clusters.
-- Embedded Rust Turbo Engine (hatchzip.exe):
+- Embedded Rust Turbo Engine (hatchzip):
   Uses multi-threaded Rust extraction (rayon + zlib-rs + crc32fast)
   for maximum speed, with a built-in Python parallel fallback engine.
 - Encrypted Archives:
